@@ -31,4 +31,4 @@ Lab3/
 
 ## Посилання
 - **Репозиторій:** https://github.com/FYZRS/web-lab-3
-- **GitHub Pages:** 
+- **GitHub Pages:** https://fyzrs.github.io/web-lab-3/
